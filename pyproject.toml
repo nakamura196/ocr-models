@@ -7,14 +7,14 @@ requires-python = ">=3.12"
 license = "MIT"
 dependencies = [
   "jsonschema==4.26.0",
-  "pyyaml==6.0.3",
+  "pyyaml==6.0.4",
 ]
 
 [project.optional-dependencies]
 # Needed only to fetch models and read ONNX graphs (sync_upstream.py) or upload (publish_hf.py).
 sync = [
   "onnx==1.23.2",
-  "huggingface-hub==2.4.0",
+  "huggingface-hub==2.5.0",
 ]
 
 [dependency-groups]
